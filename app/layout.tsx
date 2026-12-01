@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Proper Chile",
-  description: "Tienda online",
+  description: "Tienda online.",
 };
 
 export default function RootLayout({
